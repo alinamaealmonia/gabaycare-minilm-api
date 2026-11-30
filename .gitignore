@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+fastembed_cache/
+.pytest_cache/
